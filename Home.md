@@ -9,4 +9,4 @@
 
 [Репозиторий и инструкция запуска](https://github.com/darazalilova-cpu/cleaning-planner-srs) · [Релиз v1.0.0](https://github.com/darazalilova-cpu/cleaning-planner-srs/releases/tag/v1.0.0) · [Roadmap](https://github.com/users/darazalilova-cpu/projects/1)
 
-Project доступен владельцу аккаунта. Публичная диаграмма Ганта и полная таблица плана находятся в [docs/project-plan.md](https://github.com/darazalilova-cpu/cleaning-planner-srs/blob/main/docs/project-plan.md).
+Исполнитель: **Жалилова Дарья Ренатовна** (@darazalilova-cpu). Project доступен для публичного просмотра. Публичная диаграмма Ганта и полная таблица плана находятся в [docs/project-plan.md](https://github.com/darazalilova-cpu/cleaning-planner-srs/blob/main/docs/project-plan.md).
